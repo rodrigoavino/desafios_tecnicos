@@ -1,0 +1,3 @@
+Role: define um SRE especialista em PostgreSQL, AWS e Bash, habituado a rotinas sem supervisão. Isso direciona o script para falhas reais de operação, com pré-voo, trava de execução e limpeza automática.
+Task: reúne o ambiente e transforma o pedido da Lorraine em nove etapas verificáveis. A ordem protege os dados: a retenção só roda depois que o backup novo está no S3. Como o R-T-F não tem campo de contexto, os dados do ambiente ficam aqui.
+Format: exige um único bloco bash, com cabeçalho, constantes, funções e padrão de log. O resultado pode ser salvo e agendado direto, e a tabela de exit codes já serve ao runbook da SRE.

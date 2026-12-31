@@ -1,0 +1,3 @@
+Task: define a entrega, um relatório de oportunidades de economia, junto com o CSV e a leitora. Citar a Goldie leva a uma abertura com a conclusão e a uma linguagem de negócio.
+Action: detalha o trabalho em sete passos, do cálculo da conta total às ondas de execução. É onde entram os itens pedidos no enunciado: impacto, percentual, esforço e riscos. Exigir premissas declaradas evita que estimativas pareçam dados reais.
+Goal: fixa o critério de sucesso: pelo menos 15% até o fim do trimestre, sem degradar o SLA. É ele que mantém o Multi-AZ e os três NAT Gateways, além de orientar o cálculo do acumulado até a meta.

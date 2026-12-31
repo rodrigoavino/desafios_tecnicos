@@ -1,0 +1,3 @@
+Role: define um engenheiro de plataforma especialista em Python, Kubernetes e segurança de imagens. Essa especialidade direciona o resultado para produção, como se vê no UID numérico, no código pertencente ao root e no cuidado com o SIGTERM.
+Task: pede uma entrega única e reúne os dados do Lift: estrutura, dependências, porta, comando e variáveis. Como o R-T-F não tem um campo de contexto, essas informações ficam aqui. A expressão "boas práticas" virou requisitos verificáveis, como multi-stage, cache de camadas e segredos fora da imagem.
+Format: exige dois blocos de código, em ordem definida, com comentários curtos e sem texto externo. O resultado pode ser salvo direto nos arquivos, e os comentários documentam as decisões.
